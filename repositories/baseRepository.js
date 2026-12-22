@@ -1,5 +1,5 @@
 const { dbAdapter } = require('../config/db');
-const { v4 } = require('uuid');
+const { randomUUID: v4 } = require('node:crypto');
 
 
 class BaseRepository {
