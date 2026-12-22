@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { FormControl, InputLabel, makeStyles, Select } from '@material-ui/core';
-import { MenuItem } from 'material-ui';
+import { MenuItem } from '@material-ui/core';
 
 const useStyles = makeStyles((theme) => ({
     formControl: {

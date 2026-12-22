@@ -1,7 +1,8 @@
 #!/bin/bash
+set -e
 cd client 
-npm install
+npm ci
 npm run build
 cd ..
-npm install
+npm ci
 npm start
